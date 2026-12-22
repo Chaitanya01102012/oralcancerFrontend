@@ -13,11 +13,11 @@ export function Loader({
   return (
     <div className={cn("flex flex-col items-center gap-4", className)}>
       <motion.div
-        className="h-12 w-12 rounded-full border-4 border-[#6dbf8f]/15 border-t-[#6dbf8f]"
+        className="h-12 w-12 rounded-full border-4 border-[#0099b3]/15 border-t-[#0099b3]"
         animate={{ rotate: 360 }}
         transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
       />
-      <p className="text-sm text-[#a0a8b8]">{label}</p>
+      <p className="text-sm text-[#36516d]">{label}</p>
     </div>
   );
 }

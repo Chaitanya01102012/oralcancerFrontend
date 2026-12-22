@@ -14,8 +14,8 @@ export default function RecordsPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold text-white">View All Records</h1>
-        <p className="mt-1 text-[#a0a8b8]">Complete diagnostic history for your account.</p>
+        <h1 className="text-3xl font-semibold text-[#062364]">View All Records</h1>
+        <p className="mt-1 text-[#36516d]">Complete diagnostic history for your account.</p>
       </div>
 
       {isLoading && (

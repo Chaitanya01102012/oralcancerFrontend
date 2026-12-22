@@ -39,8 +39,8 @@ export default function DiagnosticReportPage({
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold text-white">Diagnostic Report</h1>
-        <p className="mt-1 text-[#a0a8b8]">AI screening results for this oral image.</p>
+        <h1 className="text-3xl font-semibold text-[#062364]">Diagnostic Report</h1>
+        <p className="mt-1 text-[#36516d]">AI screening results for this oral image.</p>
       </div>
       <ReportCard diagnostic={data} />
     </div>

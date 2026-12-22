@@ -36,13 +36,13 @@ export function UploadBox({ file, onChange }: Props) {
         onDragLeave={() => setDragging(false)}
         onDrop={onDrop}
         className={cn(
-          "flex min-h-56 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#252840] bg-[#12141f] px-6 py-10 text-center transition",
-          dragging && "border-[#6dbf8f] bg-[#6dbf8f]/5",
+          "flex min-h-56 flex-col items-center justify-center rounded-2xl border-2 border-dashed border-[#d9e5eb] bg-[#ffffff] px-6 py-10 text-center transition",
+          dragging && "border-[#0099b3] bg-[#0099b3]/5",
         )}
       >
-        <ImagePlus className="mb-3 h-10 w-10 text-[#6dbf8f]" />
-        <p className="font-medium text-white">Drag & drop an oral image</p>
-        <p className="mt-1 text-sm text-[#7a8299]">PNG or JPG up to 10MB</p>
+        <ImagePlus className="mb-3 h-10 w-10 text-[#0099b3]" />
+        <p className="font-medium text-[#062364]">Drag & drop an oral image</p>
+        <p className="mt-1 text-sm text-[#58718c]">PNG or JPG up to 10MB</p>
         <label className="mt-4 cursor-pointer">
           <input
             type="file"
@@ -53,7 +53,7 @@ export function UploadBox({ file, onChange }: Props) {
               onChange(selected);
             }}
           />
-          <span className="inline-flex h-8 items-center justify-center gap-2 rounded-lg border border-[#252840] bg-[#1e2235] px-2.5 text-sm font-medium text-[#a0a8b8] hover:bg-[#252840] hover:text-white transition-colors">
+          <span className="inline-flex h-8 items-center justify-center gap-2 rounded-lg border border-[#d9e5eb] bg-[#f2f8fa] px-2.5 text-sm font-medium text-[#36516d] hover:bg-[#d9e5eb] hover:text-[#062364] transition-colors">
             <Upload className="h-4 w-4" />
             Browse File
           </span>
@@ -61,12 +61,12 @@ export function UploadBox({ file, onChange }: Props) {
       </div>
 
       {preview && file && (
-        <div className="relative overflow-hidden rounded-2xl border border-[#252840] bg-[#12141f]">
+        <div className="relative overflow-hidden rounded-2xl border border-[#d9e5eb] bg-[#ffffff]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={preview} alt="Oral image preview" className="max-h-80 w-full object-contain" />
-          <div className="flex items-center justify-between border-t border-[#252840] px-4 py-3">
-            <p className="truncate text-sm text-[#a0a8b8]">{file.name}</p>
-            <Button type="button" variant="ghost" size="sm" onClick={() => onChange(null)} className="text-[#a0a8b8] hover:text-white hover:bg-[#1e2235]">
+          <div className="flex items-center justify-between border-t border-[#d9e5eb] px-4 py-3">
+            <p className="truncate text-sm text-[#36516d]">{file.name}</p>
+            <Button type="button" variant="ghost" size="sm" onClick={() => onChange(null)} className="text-[#36516d] hover:text-[#062364] hover:bg-[#f2f8fa]">
               <Trash2 className="mr-1 h-4 w-4" />
               Remove
             </Button>

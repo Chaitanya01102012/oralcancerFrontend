@@ -44,12 +44,12 @@ export default function DashboardPage() {
     >
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h1 className="text-3xl font-semibold text-white">Dashboard</h1>
-          <p className="mt-1 text-[#a0a8b8]">
+          <h1 className="text-3xl font-semibold text-[#062364]">Dashboard</h1>
+          <p className="mt-1 text-[#36516d]">
             Review recent diagnostics and launch a new screening.
           </p>
         </div>
-        <LinkButton href="/diagnostic/new" className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+        <LinkButton href="/diagnostic/new" className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
           Launch New Diagnostic
         </LinkButton>
       </div>

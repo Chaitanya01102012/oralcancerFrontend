@@ -124,7 +124,7 @@ export function TransformSection() {
   const slotY = (i: number) => SLOT_START_Y + i * SLOT_GAP;
 
   return (
-    <section className="border-b border-[#252840] py-24 overflow-hidden">
+    <section className="border-b border-[#d9e5eb] py-24 overflow-hidden">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 28 }}
@@ -133,13 +133,13 @@ export function TransformSection() {
           transition={{ duration: 0.55 }}
           className="text-center"
         >
-          <span className="inline-flex items-center rounded-full border border-[#6dbf8f]/30 bg-[#6dbf8f]/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#6dbf8f]">
+          <span className="inline-flex items-center rounded-full border border-[#0099b3]/30 bg-[#0099b3]/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#0099b3]">
             The Problem
           </span>
-          <h2 className="mt-5 text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
+          <h2 className="mt-5 text-3xl font-bold text-[#062364] sm:text-4xl lg:text-5xl">
             Traditional screening is designed{" "}
             <br className="hidden sm:block" />
-            for delays, <em className="not-italic text-[#a0a8b8]">not outcomes.</em>
+            for delays, <em className="not-italic text-[#36516d]">not outcomes.</em>
           </h2>
         </motion.div>
 
@@ -157,7 +157,7 @@ export function TransformSection() {
                   animate={{ opacity: 1, x: 0 }}
                   exit={{ opacity: 0, x: -20, transition: { duration: 0.4 } }}
                   transition={{ duration: 0.4, ease: "easeOut" }}
-                  className="absolute left-0 inline-flex items-center whitespace-nowrap rounded-full border border-[#252840] bg-[#1a1d2e] px-5 py-2 text-sm font-medium text-[#7a8299]"
+                  className="absolute left-0 inline-flex items-center whitespace-nowrap rounded-full border border-[#d9e5eb] bg-[#ffffff] px-5 py-2 text-sm font-medium text-[#58718c]"
                   style={{ top: `calc(50% + ${slotY(i)}px)` }}
                 >
                   {pair.problem}
@@ -174,20 +174,20 @@ export function TransformSection() {
               transition={{ delay: 0.1, duration: 0.5, ease: "easeOut" }}
               className="relative"
             >
-              <div className="absolute -inset-8 rounded-full bg-[#6dbf8f]/8 blur-2xl" />
-              <div className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#252840] bg-[#1a1d2e] shadow-2xl shadow-black/40">
+              <div className="absolute -inset-8 rounded-full bg-[#0099b3]/8 blur-2xl" />
+              <div className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#d9e5eb] bg-[#ffffff] shadow-2xl shadow-black/40">
                 <Image
-                  src="/OralSense AI Logo.png"
+                  src="/OralSense Logo.png"
                   alt="OralSense AI"
-                  width={80}
-                  height={80}
-                  className="h-16 w-auto object-contain"
+                  width={64}
+                  height={64}
+                  className="h-16 w-16 object-cover object-left"
                 />
               </div>
               <motion.div
                 animate={{ scale: [1, 1.25, 1], opacity: [0.2, 0, 0.2] }}
                 transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -inset-4 rounded-full border border-[#6dbf8f]/20"
+                className="absolute -inset-4 rounded-full border border-[#0099b3]/20"
               />
             </motion.div>
           </div>
@@ -211,7 +211,7 @@ export function TransformSection() {
                 }}
                 transition={{ duration: 1.1, ease: [0.45, 0.02, 0.15, 1] }}
                 onAnimationComplete={onReachCenter}
-                className="absolute z-30 inline-flex items-center whitespace-nowrap rounded-full border border-[#252840] bg-[#1a1d2e] px-5 py-2 text-sm font-medium text-[#7a8299]"
+                className="absolute z-30 inline-flex items-center whitespace-nowrap rounded-full border border-[#d9e5eb] bg-[#ffffff] px-5 py-2 text-sm font-medium text-[#58718c]"
               >
                 {pairs[travelIdx].problem}
               </motion.span>
@@ -226,7 +226,7 @@ export function TransformSection() {
                 initial={{ scale: 0.8, opacity: 0.5 }}
                 animate={{ scale: 1.6, opacity: 0 }}
                 transition={{ duration: 0.4, ease: "easeOut" }}
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-15 h-28 w-28 rounded-full border-2 border-[#6dbf8f]/40 pointer-events-none"
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-15 h-28 w-28 rounded-full border-2 border-[#0099b3]/40 pointer-events-none"
               />
             )}
           </AnimatePresence>
@@ -250,7 +250,7 @@ export function TransformSection() {
                 }}
                 transition={{ duration: 1.1, ease: [0.45, 0.02, 0.15, 1] }}
                 onAnimationComplete={onReachRight}
-                className="absolute z-30 inline-flex items-center whitespace-nowrap rounded-full bg-[#6dbf8f] px-5 py-2 text-sm font-semibold text-[#0d1a14] shadow-lg shadow-[#6dbf8f]/20"
+                className="absolute z-30 inline-flex items-center whitespace-nowrap rounded-full bg-[#0099b3] px-5 py-2 text-sm font-semibold text-[#ffffff] shadow-lg shadow-[#0099b3]/20"
               >
                 {pairs[travelIdx].solution}
               </motion.span>
@@ -273,7 +273,7 @@ export function TransformSection() {
                   onAnimationComplete={() => {
                     justPlaced.current.delete(i);
                   }}
-                  className="absolute right-0 inline-flex items-center whitespace-nowrap rounded-full bg-[#6dbf8f] px-5 py-2 text-sm font-semibold text-[#0d1a14]"
+                  className="absolute right-0 inline-flex items-center whitespace-nowrap rounded-full bg-[#0099b3] px-5 py-2 text-sm font-semibold text-[#ffffff]"
                   style={{ top: `calc(50% + ${slotY(i)}px)` }}
                 >
                   {pair.solution}
@@ -288,7 +288,7 @@ export function TransformSection() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.5, duration: 0.5 }}
-          className="mt-6 text-center text-sm text-[#7a8299]"
+          className="mt-6 text-center text-sm text-[#58718c]"
         >
           OralCare AI transforms every bottleneck into a clinical advantage.
         </motion.p>

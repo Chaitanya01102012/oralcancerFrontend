@@ -8,22 +8,22 @@ export function StatisticsCard({
   lastDate?: string | null;
 }) {
   return (
-    <Card className="border-[#252840] bg-[#1a1d2e] shadow-sm">
+    <Card className="border-[#d9e5eb] bg-[#ffffff] shadow-sm">
       <CardHeader>
-        <CardTitle className="text-lg text-white">Quick Statistics</CardTitle>
+        <CardTitle className="text-lg text-[#062364]">Quick Statistics</CardTitle>
       </CardHeader>
       <CardContent className="grid grid-cols-2 gap-4">
-        <div className="rounded-xl bg-[#6dbf8f]/10 p-4">
-          <p className="text-xs font-medium uppercase tracking-wide text-[#6dbf8f]">
+        <div className="rounded-xl bg-[#0099b3]/10 p-4">
+          <p className="text-xs font-medium uppercase tracking-wide text-[#0099b3]">
             Total Diagnostics
           </p>
-          <p className="mt-2 text-3xl font-semibold text-white">{total}</p>
+          <p className="mt-2 text-3xl font-semibold text-[#062364]">{total}</p>
         </div>
-        <div className="rounded-xl bg-[#1e2235] p-4">
-          <p className="text-xs font-medium uppercase tracking-wide text-[#7a8299]">
+        <div className="rounded-xl bg-[#f2f8fa] p-4">
+          <p className="text-xs font-medium uppercase tracking-wide text-[#58718c]">
             Last Diagnostic
           </p>
-          <p className="mt-2 text-sm font-semibold text-white">
+          <p className="mt-2 text-sm font-semibold text-[#062364]">
             {lastDate ? new Date(lastDate).toLocaleDateString() : "—"}
           </p>
         </div>

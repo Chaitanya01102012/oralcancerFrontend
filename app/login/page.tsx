@@ -213,13 +213,13 @@ export default function LoginPage() {
         : "Access your OralCare AI diagnostic workspace.";
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#12141f]">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(109,191,143,0.08)_0%,_transparent_60%)]" />
+    <div className="flex min-h-screen flex-col bg-[#ffffff]">
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(0,153,179,0.08)_0%,_transparent_60%)]" />
       <Navbar />
       <main className="relative mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-4 py-12">
-        <div className="rounded-3xl border border-[#252840] bg-[#1a1d2e] p-8 shadow-sm">
-          <h1 className="text-2xl font-semibold text-white">{title}</h1>
-          <p className="mt-2 text-sm text-[#a0a8b8]">{subtitle}</p>
+        <div className="rounded-3xl border border-[#d9e5eb] bg-[#ffffff] p-8 shadow-sm">
+          <h1 className="text-2xl font-semibold text-[#062364]">{title}</h1>
+          <p className="mt-2 text-sm text-[#36516d]">{subtitle}</p>
 
           {mode === "login" ? (
             <form className="mt-8 space-y-4" onSubmit={loginForm.handleSubmit(onLogin)}>
@@ -235,7 +235,7 @@ export default function LoginPage() {
                   <Label htmlFor="password">Password</Label>
                   <button
                     type="button"
-                    className="text-xs font-medium text-[#6dbf8f] hover:underline"
+                    className="text-xs font-medium text-[#0099b3] hover:underline"
                     onClick={openReset}
                   >
                     Forgot password?
@@ -260,7 +260,7 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+                className="w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
                 disabled={submitting}
               >
                 {submitting ? "Signing in..." : "Login"}
@@ -282,7 +282,7 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+                className="w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
                 disabled={submitting}
               >
                 {submitting ? "Creating..." : "Create Account"}
@@ -299,7 +299,7 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+                className="w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
                 disabled={submitting}
               >
                 {submitting ? "Sending code..." : "Send reset code"}
@@ -322,16 +322,16 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+                className="w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
                 disabled={submitting}
               >
                 {submitting ? "Verifying..." : "Verify code"}
               </Button>
-              <p className="text-center text-xs text-[#7a8299]">
+              <p className="text-center text-xs text-[#58718c]">
                 Didn&apos;t get a code?{" "}
                 <button
                   type="button"
-                  className="font-medium text-[#6dbf8f]"
+                  className="font-medium text-[#0099b3]"
                   onClick={resendCode}
                   disabled={submitting}
                 >
@@ -365,7 +365,7 @@ export default function LoginPage() {
               </div>
               <Button
                 type="submit"
-                className="w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+                className="w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
                 disabled={submitting}
               >
                 {submitting ? "Saving..." : "Reset password"}
@@ -373,13 +373,13 @@ export default function LoginPage() {
             </form>
           )}
 
-          <p className="mt-6 text-center text-sm text-[#a0a8b8]">
+          <p className="mt-6 text-center text-sm text-[#36516d]">
             {mode === "login" ? (
               <>
                 Need an account?{" "}
                 <button
                   type="button"
-                  className="font-medium text-[#6dbf8f]"
+                  className="font-medium text-[#0099b3]"
                   onClick={() => setMode("register")}
                 >
                   Register
@@ -390,7 +390,7 @@ export default function LoginPage() {
                 Already registered?{" "}
                 <button
                   type="button"
-                  className="font-medium text-[#6dbf8f]"
+                  className="font-medium text-[#0099b3]"
                   onClick={() => setMode("login")}
                 >
                   Login
@@ -399,14 +399,14 @@ export default function LoginPage() {
             ) : (
               <>
                 Remembered your password?{" "}
-                <button type="button" className="font-medium text-[#6dbf8f]" onClick={backToLogin}>
+                <button type="button" className="font-medium text-[#0099b3]" onClick={backToLogin}>
                   Back to login
                 </button>
               </>
             )}
           </p>
-          <p className="mt-3 text-center text-xs text-[#7a8299]">
-            <Link href="/" className="hover:text-[#6dbf8f] transition-colors">Back to homepage</Link>
+          <p className="mt-3 text-center text-xs text-[#58718c]">
+            <Link href="/" className="hover:text-[#0099b3] transition-colors">Back to homepage</Link>
           </p>
         </div>
       </main>

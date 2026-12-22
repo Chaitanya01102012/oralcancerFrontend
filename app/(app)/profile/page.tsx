@@ -87,12 +87,12 @@ export default function ProfilePage() {
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold text-white">User Profile</h1>
-        <p className="mt-1 text-[#a0a8b8]">Manage your clinical profile details.</p>
+        <h1 className="text-3xl font-semibold text-[#062364]">User Profile</h1>
+        <p className="mt-1 text-[#36516d]">Manage your clinical profile details.</p>
       </div>
 
       <form
-        className="space-y-4 rounded-2xl border border-[#252840] bg-[#1a1d2e] p-6 shadow-sm"
+        className="space-y-4 rounded-2xl border border-[#d9e5eb] bg-[#ffffff] p-6 shadow-sm"
         onSubmit={form.handleSubmit((values) => mutation.mutate(values))}
       >
         <div className="grid gap-4 sm:grid-cols-2">
@@ -158,7 +158,7 @@ export default function ProfilePage() {
           <Textarea id="clinical_notes" rows={4} {...form.register("clinical_notes")} />
         </div>
 
-        <Button type="submit" className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]" disabled={mutation.isPending}>
+        <Button type="submit" className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]" disabled={mutation.isPending}>
           {mutation.isPending ? "Saving..." : "Save Profile"}
         </Button>
       </form>

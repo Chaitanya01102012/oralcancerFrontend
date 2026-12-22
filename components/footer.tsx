@@ -12,22 +12,22 @@ const navLinks = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#252840] bg-[#1a1d2e]">
+    <footer className="border-t border-[#d9e5eb] bg-[#ffffff]">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {/* Brand column */}
           <div>
             <Image
-              src="/OralSense AI Logo.png"
+              src="/OralSense Logo.png"
               alt="OralSense AI"
               width={120}
-              height={36}
+              height={42}
               className="h-9 w-auto"
             />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#7a8299]">
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#58718c]">
               AI-assisted oral cancer screening designed for modern clinical workflows. For screening assistance only — all results require clinician review.
             </p>
-            {/* <div className="mt-5 flex items-center gap-2 text-sm text-[#7a8299]">
+            {/* <div className="mt-5 flex items-center gap-2 text-sm text-[#58718c]">
               
               
             </div> */}
@@ -35,13 +35,13 @@ export function Footer() {
 
           {/* Navigation column */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#7a8299]">Platform</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#58718c]">Platform</p>
             <ul className="mt-4 space-y-2.5">
               {navLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-[#a0a8b8] transition-colors hover:text-[#6dbf8f]"
+                    className="text-sm text-[#36516d] transition-colors hover:text-[#0099b3]"
                   >
                     {link.label}
                   </Link>
@@ -52,24 +52,24 @@ export function Footer() {
 
           {/* Contact column */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#7a8299]">Contact</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#58718c]">Contact</p>
             <ul className="mt-4 space-y-2.5">
               <li>
                 <a
                   href="mailto:support@oralcare-ai.local"
-                  className="inline-flex items-center gap-2 text-sm text-[#a0a8b8] transition-colors hover:text-[#6dbf8f]"
+                  className="inline-flex items-center gap-2 text-sm text-[#36516d] transition-colors hover:text-[#0099b3]"
                 >
                   <Mail className="h-4 w-4" />
                   support@oralcare-ai.local
                 </a>
               </li>
               <li>
-                <Link href="/login" className="text-sm text-[#a0a8b8] transition-colors hover:text-[#6dbf8f]">
+                <Link href="/login" className="text-sm text-[#36516d] transition-colors hover:text-[#0099b3]">
                   Login
                 </Link>
               </li>
               <li>
-                <Link href="/login" className="text-sm text-[#a0a8b8] transition-colors hover:text-[#6dbf8f]">
+                <Link href="/login" className="text-sm text-[#36516d] transition-colors hover:text-[#0099b3]">
                   Start Diagnosis
                 </Link>
               </li>
@@ -78,11 +78,11 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[#252840] pt-6 sm:flex-row">
-          <p className="text-xs text-[#7a8299]">
+        <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-[#d9e5eb] pt-6 sm:flex-row">
+          <p className="text-xs text-[#58718c]">
             © {new Date().getFullYear()} OralCare AI. All rights reserved. For screening assistance only.
           </p>
-          <p className="text-xs text-[#7a8299]">
+          <p className="text-xs text-[#58718c]">
             AI outputs are not a substitute for professional medical advice.
           </p>
         </div>

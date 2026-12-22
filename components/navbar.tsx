@@ -40,16 +40,16 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
             : { opacity: 1, y: 0, pointerEvents: "auto" }
         }
         transition={{ duration: 0.25, ease: "easeInOut" }}
-        className="absolute inset-x-0 top-0 border-b border-[#252840] bg-[#12141f]/90 backdrop-blur-md"
+        className="absolute inset-x-0 top-0 border-b border-[#d9e5eb] bg-[#ffffff]/95 backdrop-blur-md"
         style={{ position: "absolute" }}
       >
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
           <Link href="/" className="flex items-center gap-2">
             <Image
-              src="/OralSense AI Logo.png"
+              src="/OralSense Logo.png"
               alt="OralSense AI"
               width={140}
-              height={40}
+              height={49}
               className="h-10 w-auto"
               priority
             />
@@ -63,8 +63,8 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
                     key={link.href}
                     href={link.href}
                     className={cn(
-                      "text-sm font-medium text-[#a0a8b8] transition-colors duration-200 hover:text-white",
-                      pathname === link.href && "text-white"
+                      "text-sm font-medium text-[#36516d] transition-colors duration-200 hover:text-[#062364]",
+                      pathname === link.href && "text-[#062364]"
                     )}
                   >
                     {link.label}
@@ -72,10 +72,10 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
                 ))}
               </nav>
               <div className="hidden items-center gap-3 md:flex">
-                <LinkButton href="/login" variant="ghost" className="text-[#a0a8b8] hover:text-white hover:bg-[#1e2235]">
+                <LinkButton href="/login" variant="ghost" className="text-[#36516d] hover:text-[#062364] hover:bg-[#f2f8fa]">
                   Login
                 </LinkButton>
-                <LinkButton href="/login" className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+                <LinkButton href="/login" className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
                   Start Diagnosis
                 </LinkButton>
               </div>
@@ -92,19 +92,19 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
         </div>
 
         {variant === "marketing" && open && (
-          <div className="border-t border-[#252840] bg-[#12141f] px-4 py-4 md:hidden">
+          <div className="border-t border-[#d9e5eb] bg-[#ffffff] px-4 py-4 md:hidden">
             <div className="flex flex-col gap-3">
               {links.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-sm font-medium text-[#a0a8b8] transition-colors hover:text-white"
+                  className="text-sm font-medium text-[#36516d] transition-colors hover:text-[#062364]"
                   onClick={() => setOpen(false)}
                 >
                   {link.label}
                 </Link>
               ))}
-              <LinkButton href="/login" className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+              <LinkButton href="/login" className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
                 Start Diagnosis
               </LinkButton>
             </div>
@@ -124,15 +124,15 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
           transition={{ duration: 0.35, ease: [0.25, 0.46, 0.45, 0.94] }}
           className="absolute inset-x-0 top-3 flex justify-center px-4"
         >
-          <div className="flex items-center gap-1 rounded-full border border-white/10 bg-slate-900 px-2 py-1.5 shadow-xl shadow-black/20 backdrop-blur-md">
+          <div className="flex items-center gap-1 rounded-full border border-[#d9e5eb] bg-white px-2 py-1.5 shadow-xl shadow-black/20 backdrop-blur-md">
             {/* Logo — icon portion only in circle */}
             <Link href="/" className="mr-2 flex items-center transition">
               <div className="h-8 w-8 overflow-hidden rounded-full">
                 <Image
-                  src="/OralSense AI Logo.png"
+                  src="/OralSense Logo.png"
                   alt="OralSense AI"
                   width={80}
-                  height={32}
+                  height={28}
                   className="h-full w-auto max-w-none object-cover object-left"
                 />
               </div>
@@ -145,8 +145,8 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "rounded-full px-3.5 py-1.5 text-sm font-medium text-slate-300 transition-colors duration-200 hover:bg-white/10 hover:text-white",
-                    pathname === link.href && "text-white"
+                    "rounded-full px-3.5 py-1.5 text-sm font-medium text-[#062364] transition-colors duration-200 hover:bg-[#f2f8fa] hover:text-[#0099b3]",
+                    pathname === link.href && "text-[#0099b3]"
                   )}
                 >
                   {link.label}
@@ -157,7 +157,7 @@ export function Navbar({ variant = "marketing" }: { variant?: "marketing" | "app
             {/* CTA */}
             <Link
               href="/login"
-              className="ml-1 rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-slate-900 transition-all duration-200 hover:bg-slate-100 hover:shadow-md"
+              className="ml-1 rounded-full bg-[#0099b3] px-4 py-1.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#007d96] hover:shadow-md"
             >
               Start Diagnosis
             </Link>

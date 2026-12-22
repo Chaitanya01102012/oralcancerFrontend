@@ -20,14 +20,14 @@ export function AppNavbar() {
   const { user, logout } = useAuth();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#252840] bg-[#12141f]/95 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-[#d9e5eb] bg-[#ffffff]/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/dashboard" className="flex items-center gap-2">
           <Image
-            src="/OralSense AI Logo.png"
+            src="/OralSense Logo.png"
             alt="OralSense AI"
             width={140}
-            height={40}
+            height={49}
             className="h-10 w-auto"
             priority
           />
@@ -39,8 +39,8 @@ export function AppNavbar() {
               key={href}
               href={href}
               className={cn(
-                "inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-[#a0a8b8] transition hover:bg-[#1e2235] hover:text-[#6dbf8f]",
-                pathname.startsWith(href) && "bg-[#6dbf8f]/10 text-[#6dbf8f]",
+                "inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium text-[#36516d] transition hover:bg-[#f2f8fa] hover:text-[#0099b3]",
+                pathname.startsWith(href) && "bg-[#0099b3]/10 text-[#0099b3]",
               )}
             >
               <Icon className="h-4 w-4" />
@@ -50,7 +50,7 @@ export function AppNavbar() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <span className="hidden text-sm text-[#a0a8b8] md:inline">
+          <span className="hidden text-sm text-[#36516d] md:inline">
             {user?.full_name || user?.email}
           </span>
           <Button
@@ -58,7 +58,7 @@ export function AppNavbar() {
             size="icon"
             onClick={() => logout()}
             aria-label="Logout"
-            className="text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white"
+            className="text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]"
           >
             <LogOut className="h-4 w-4" />
           </Button>
