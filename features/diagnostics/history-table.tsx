@@ -107,10 +107,10 @@ export function DiagnosticHistoryTable({ items }: { items: Diagnostic[] }) {
         </Select>
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-[#252840] bg-[#1a1d2e] shadow-sm">
+      <div className="overflow-hidden rounded-xl border border-[#d9e5eb] bg-[#ffffff] shadow-sm">
         <div className="overflow-x-auto">
           <table className="min-w-full text-left text-sm">
-            <thead className="bg-[#1e2235] text-[#a0a8b8]">
+            <thead className="bg-[#f2f8fa] text-[#36516d]">
               <tr>
                 <th className="px-4 py-3 font-medium">Prediction</th>
                 <th className="px-4 py-3 font-medium">Confidence</th>
@@ -121,34 +121,34 @@ export function DiagnosticHistoryTable({ items }: { items: Diagnostic[] }) {
             <tbody>
               {filtered.length === 0 ? (
                 <tr>
-                  <td colSpan={4} className="px-4 py-10 text-center text-[#7a8299]">
+                  <td colSpan={4} className="px-4 py-10 text-center text-[#58718c]">
                     No records found.
                   </td>
                 </tr>
               ) : (
                 filtered.map((item) => (
-                  <tr key={item.id} className="border-t border-[#252840]">
-                    <td className="px-4 py-3 font-medium text-white">{item.prediction}</td>
+                  <tr key={item.id} className="border-t border-[#d9e5eb]">
+                    <td className="px-4 py-3 font-medium text-[#062364]">{item.prediction}</td>
                     <td className="px-4 py-3">
                       <Badge variant="secondary">{formatConfidencePercent(item.confidence)}</Badge>
                     </td>
-                    <td className="px-4 py-3 text-[#a0a8b8]">
+                    <td className="px-4 py-3 text-[#36516d]">
                       {format(new Date(item.created_at), "MMM d, yyyy")}
                     </td>
                     <td className="px-4 py-3">
                       <div className="flex flex-wrap gap-2">
-                        <LinkButton href={`/reports/${item.id}`} size="sm" variant="outline" className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+                        <LinkButton href={`/reports/${item.id}`} size="sm" variant="outline" className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
                           <Eye className="mr-1 h-4 w-4" />
                           View
                         </LinkButton>
-                        <Button size="sm" variant="outline" onClick={() => handleDownload(item.id)} className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+                        <Button size="sm" variant="outline" onClick={() => handleDownload(item.id)} className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
                           <Download className="mr-1 h-4 w-4" />
                           Download
                         </Button>
                         <Button
                           size="sm"
                           variant="outline"
-                          className="border-[#252840] text-[#e05555] hover:bg-[#e05555]/10 hover:text-[#e05555]"
+                          className="border-[#d9e5eb] text-[#e05555] hover:bg-[#e05555]/10 hover:text-[#e05555]"
                           onClick={() => {
                             if (confirm("Delete this diagnostic and its report?")) {
                               deleteMutation.mutate(item.id);

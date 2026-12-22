@@ -23,7 +23,7 @@ export function ProbabilityChart({
 
   if (data.length === 0) {
     return (
-      <p className="rounded-xl bg-[#1e2235] px-4 py-8 text-center text-sm text-[#7a8299]">
+      <p className="rounded-xl bg-[#f2f8fa] px-4 py-8 text-center text-sm text-[#58718c]">
         Probability distribution unavailable.
       </p>
     );
@@ -33,14 +33,14 @@ export function ProbabilityChart({
     <div className="h-64 w-full">
       <ResponsiveContainer width="100%" height="100%">
         <BarChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 24 }}>
-          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#252840" />
-          <XAxis dataKey="name" tick={{ fontSize: 12, fill: "#a0a8b8" }} interval={0} angle={-20} textAnchor="end" height={50} />
-          <YAxis unit="%" tick={{ fontSize: 12, fill: "#a0a8b8" }} />
+          <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#d9e5eb" />
+          <XAxis dataKey="name" tick={{ fontSize: 12, fill: "#36516d" }} interval={0} angle={-20} textAnchor="end" height={50} />
+          <YAxis unit="%" tick={{ fontSize: 12, fill: "#36516d" }} />
           <Tooltip
             formatter={(value) => [`${value}%`, "Probability"]}
-            contentStyle={{ backgroundColor: "#1a1d2e", border: "1px solid #252840", borderRadius: "8px", color: "#f0f2f8" }}
+            contentStyle={{ backgroundColor: "#ffffff", border: "1px solid #d9e5eb", borderRadius: "8px", color: "#062364" }}
           />
-          <Bar dataKey="value" fill="#6dbf8f" radius={[6, 6, 0, 0]} />
+          <Bar dataKey="value" fill="#0099b3" radius={[6, 6, 0, 0]} />
         </BarChart>
       </ResponsiveContainer>
     </div>

@@ -80,17 +80,17 @@ export default function ProcessingPage() {
   return (
     <div className="flex min-h-[70vh] flex-col items-center justify-center px-4 text-center">
       <motion.div
-        className="h-16 w-16 rounded-full border-4 border-[#6dbf8f]/15 border-t-[#6dbf8f]"
+        className="h-16 w-16 rounded-full border-4 border-[#0099b3]/15 border-t-[#0099b3]"
         animate={{ rotate: 360 }}
         transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
       />
-      <h1 className="mt-8 text-2xl font-semibold text-white">AI Processing</h1>
-      <p className="mt-2 max-w-md text-[#a0a8b8]">{STATUS_MESSAGES[statusIndex]}</p>
+      <h1 className="mt-8 text-2xl font-semibold text-[#062364]">AI Processing</h1>
+      <p className="mt-2 max-w-md text-[#36516d]">{STATUS_MESSAGES[statusIndex]}</p>
       <div className="mt-8 w-full max-w-md space-y-2">
         <Progress value={progress} />
-        <p className="text-sm text-[#7a8299]">{progress}% complete</p>
+        <p className="text-sm text-[#58718c]">{progress}% complete</p>
       </div>
-      <p className="mt-6 text-xs text-[#7a8299]">
+      <p className="mt-6 text-xs text-[#58718c]">
         Please keep this window open. Navigation is disabled while analysis is running.
       </p>
     </div>

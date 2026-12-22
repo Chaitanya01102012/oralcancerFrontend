@@ -40,45 +40,45 @@ type PatientValues = z.infer<typeof patientSchema>;
 function PhotoGuide() {
   return (
     <div className="space-y-4">
-      <div className="flex items-start gap-2 rounded-xl border border-[#2a3a5c] bg-[#131929] p-4">
-        <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#5b9cf5]" />
+      <div className="flex items-start gap-2 rounded-xl border border-[#d9e5eb] bg-[#ffffff] p-4">
+        <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#0099b3]" />
         <div className="space-y-1">
-          <p className="text-sm font-medium text-white">How to take the right photo</p>
-          <p className="text-sm text-[#7a8299]">
-            For accurate AI analysis, the image must show <span className="text-white font-medium">only the inside of the mouth</span> — tongue, gums, inner cheeks, palate, or the affected oral area. Photos that include the full face add noise and reduce diagnostic accuracy.
+          <p className="text-sm font-medium text-[#062364]">How to take the right photo</p>
+          <p className="text-sm text-[#58718c]">
+            For accurate AI analysis, the image must show <span className="text-[#062364] font-medium">only the inside of the mouth</span> — tongue, gums, inner cheeks, palate, or the affected oral area. Photos that include the full face add noise and reduce diagnostic accuracy.
           </p>
         </div>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2">
         {/* Correct example */}
-        <div className="rounded-xl border border-[#1e3a2a] bg-[#0f1f17] p-4">
+        <div className="rounded-xl border border-[#cce9ee] bg-[#f3fafb] p-4">
           <div className="mb-3 flex items-center gap-2">
-            <CheckCircle2 className="h-5 w-5 text-[#6dbf8f]" />
-            <span className="text-sm font-medium text-[#6dbf8f]">Correct</span>
+            <CheckCircle2 className="h-5 w-5 text-[#0099b3]" />
+            <span className="text-sm font-medium text-[#0099b3]">Correct</span>
           </div>
-          <div className="overflow-hidden rounded-lg bg-[#12141f]">
+          <div className="overflow-hidden rounded-lg bg-[#ffffff]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/guide-correct.jpg" alt="Correct: close-up of oral cavity" className="h-36 w-full object-cover" />
           </div>
-          <ul className="mt-3 space-y-1.5 text-xs text-[#7a8299]">
-            <li className="flex items-start gap-1.5"><span className="mt-px text-[#6dbf8f]">✓</span> Close-up of the oral cavity</li>
-            <li className="flex items-start gap-1.5"><span className="mt-px text-[#6dbf8f]">✓</span> Only mouth interior visible</li>
-            <li className="flex items-start gap-1.5"><span className="mt-px text-[#6dbf8f]">✓</span> Good lighting, area of concern in focus</li>
+          <ul className="mt-3 space-y-1.5 text-xs text-[#58718c]">
+            <li className="flex items-start gap-1.5"><span className="mt-px text-[#0099b3]">✓</span> Close-up of the oral cavity</li>
+            <li className="flex items-start gap-1.5"><span className="mt-px text-[#0099b3]">✓</span> Only mouth interior visible</li>
+            <li className="flex items-start gap-1.5"><span className="mt-px text-[#0099b3]">✓</span> Good lighting, area of concern in focus</li>
           </ul>
         </div>
 
         {/* Incorrect example */}
-        <div className="rounded-xl border border-[#3a1e1e] bg-[#1f0f0f] p-4">
+        <div className="rounded-xl border border-[#f4d9d9] bg-[#fdf2f2] p-4">
           <div className="mb-3 flex items-center gap-2">
             <XCircle className="h-5 w-5 text-[#e05555]" />
             <span className="text-sm font-medium text-[#e05555]">Incorrect</span>
           </div>
-          <div className="overflow-hidden rounded-lg bg-[#12141f]">
+          <div className="overflow-hidden rounded-lg bg-[#ffffff]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/guide-incorrect.jpg" alt="Incorrect: full face visible" className="h-36 w-full object-cover" />
           </div>
-          <ul className="mt-3 space-y-1.5 text-xs text-[#7a8299]">
+          <ul className="mt-3 space-y-1.5 text-xs text-[#58718c]">
             <li className="flex items-start gap-1.5"><span className="mt-px text-[#e05555]">✗</span> Full face visible — adds noise</li>
             <li className="flex items-start gap-1.5"><span className="mt-px text-[#e05555]">✗</span> Mouth too small in the frame</li>
             <li className="flex items-start gap-1.5"><span className="mt-px text-[#e05555]">✗</span> AI cannot isolate the oral area</li>
@@ -86,9 +86,9 @@ function PhotoGuide() {
         </div>
       </div>
 
-      <div className="rounded-lg bg-[#1e2235] px-4 py-3">
-        <p className="text-xs text-[#7a8299]">
-          <span className="font-medium text-[#a0a8b8]">Tip:</span> Use a phone camera with flash on. Pull back the lips/cheek and photograph the specific area of concern from about 10–15 cm away. Ensure the image is sharp and well-lit.
+      <div className="rounded-lg bg-[#f2f8fa] px-4 py-3">
+        <p className="text-xs text-[#58718c]">
+          <span className="font-medium text-[#36516d]">Tip:</span> Use a phone camera with flash on. Pull back the lips/cheek and photograph the specific area of concern from about 10–15 cm away. Ensure the image is sharp and well-lit.
         </p>
       </div>
     </div>
@@ -133,21 +133,21 @@ export default function NewDiagnosticPage() {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
-        <h1 className="text-3xl font-semibold text-white">New Diagnostic</h1>
-        <p className="mt-1 text-[#a0a8b8]">
+        <h1 className="text-3xl font-semibold text-[#062364]">New Diagnostic</h1>
+        <p className="mt-1 text-[#36516d]">
           Step {step} of 2 — {step === 1 ? "Patient Information" : "Upload Oral Image"}
         </p>
       </div>
 
       <div className="flex gap-2">
-        <div className={`h-1.5 flex-1 rounded-full ${step >= 1 ? "bg-[#6dbf8f]" : "bg-[#252840]"}`} />
-        <div className={`h-1.5 flex-1 rounded-full ${step >= 2 ? "bg-[#6dbf8f]" : "bg-[#252840]"}`} />
+        <div className={`h-1.5 flex-1 rounded-full ${step >= 1 ? "bg-[#0099b3]" : "bg-[#d9e5eb]"}`} />
+        <div className={`h-1.5 flex-1 rounded-full ${step >= 2 ? "bg-[#0099b3]" : "bg-[#d9e5eb]"}`} />
       </div>
 
       {step === 1 ? (
         <form
           onSubmit={form.handleSubmit(() => setStep(2))}
-          className="space-y-4 rounded-2xl border border-[#252840] bg-[#1a1d2e] p-6 shadow-sm"
+          className="space-y-4 rounded-2xl border border-[#d9e5eb] bg-[#ffffff] p-6 shadow-sm"
         >
           <div className="grid gap-4 sm:grid-cols-2">
             <div className="space-y-2 sm:col-span-2">
@@ -218,21 +218,21 @@ export default function NewDiagnosticPage() {
             <Textarea id="clinical_notes" rows={4} {...form.register("clinical_notes")} />
           </div>
 
-          <Button type="submit" className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+          <Button type="submit" className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
             Next
           </Button>
         </form>
       ) : (
-        <div className="space-y-6 rounded-2xl border border-[#252840] bg-[#1a1d2e] p-6 shadow-sm">
+        <div className="space-y-6 rounded-2xl border border-[#d9e5eb] bg-[#ffffff] p-6 shadow-sm">
           <PhotoGuide />
           <UploadBox file={file} onChange={setFile} />
           <div className="flex gap-3">
-            <Button type="button" variant="outline" onClick={() => setStep(1)} className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+            <Button type="button" variant="outline" onClick={() => setStep(1)} className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
               Back
             </Button>
             <Button
               type="button"
-              className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]"
+              className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]"
               onClick={() => {
                 if (!file) {
                   toast.error("Please upload an oral image");

@@ -39,22 +39,22 @@ export function ReportCard({
     <div className="space-y-6">
       {showActions && (
         <div className="flex flex-wrap gap-3">
-          <Button onClick={handleDownload} className="bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+          <Button onClick={handleDownload} className="bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
             <Download className="mr-2 h-4 w-4" />
             Download PDF Report
           </Button>
-          <LinkButton href="/diagnostic/new" variant="outline" className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+          <LinkButton href="/diagnostic/new" variant="outline" className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
             Launch New Diagnostic
           </LinkButton>
-          <LinkButton href="/dashboard" variant="ghost" className="text-[#a0a8b8] hover:text-white hover:bg-[#1e2235]">
+          <LinkButton href="/dashboard" variant="ghost" className="text-[#36516d] hover:text-[#062364] hover:bg-[#f2f8fa]">
             Return Dashboard
           </LinkButton>
         </div>
       )}
       <div className="grid gap-6 lg:grid-cols-2">
-        <Card className="border-[#252840] bg-[#1a1d2e] shadow-sm">
+        <Card className="border-[#d9e5eb] bg-[#ffffff] shadow-sm">
           <CardHeader>
-            <CardTitle className="text-white">Uploaded Oral Image</CardTitle>
+            <CardTitle className="text-[#062364]">Uploaded Oral Image</CardTitle>
           </CardHeader>
           <CardContent>
             {imageUrl ? (
@@ -62,36 +62,36 @@ export function ReportCard({
               <img
                 src={imageUrl}
                 alt="Uploaded oral lesion"
-                className="max-h-96 w-full rounded-xl object-contain bg-[#12141f]"
+                className="max-h-96 w-full rounded-xl object-contain bg-[#ffffff]"
               />
             ) : (
-              <p className="text-sm text-[#7a8299]">Image unavailable.</p>
+              <p className="text-sm text-[#58718c]">Image unavailable.</p>
             )}
           </CardContent>
         </Card>
 
-        <Card className="border-[#252840] bg-[#1a1d2e] shadow-sm">
+        <Card className="border-[#d9e5eb] bg-[#ffffff] shadow-sm">
           <CardHeader>
-            <CardTitle className="text-white">Analysis Result</CardTitle>
+            <CardTitle className="text-[#062364]">Analysis Result</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
             <div>
-              <p className="text-sm text-[#7a8299]">Diagnosis</p>
-              <p className="text-2xl font-semibold text-white">{diagnostic.prediction}</p>
+              <p className="text-sm text-[#58718c]">Diagnosis</p>
+              <p className="text-2xl font-semibold text-[#062364]">{diagnostic.prediction}</p>
             </div>
             <div>
-              <p className="text-sm text-[#7a8299]">Description</p>
-              <p className="text-[#c8d0e0]">{info.description || "No description available."}</p>
+              <p className="text-sm text-[#58718c]">Description</p>
+              <p className="text-[#29445f]">{info.description || "No description available."}</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <div>
-                <p className="mb-1 text-sm text-[#7a8299]">Severity</p>
+                <p className="mb-1 text-sm text-[#58718c]">Severity</p>
                 <Badge variant={severityVariant(info.severity)}>{info.severity || "N/A"}</Badge>
               </div>
             </div>
             <div>
-              <p className="text-sm text-[#7a8299]">Recommendation</p>
-              <p className="text-[#c8d0e0]">{info.recommendation || "Consult a clinician."}</p>
+              <p className="text-sm text-[#58718c]">Recommendation</p>
+              <p className="text-[#29445f]">{info.recommendation || "Consult a clinician."}</p>
             </div>
           </CardContent>
         </Card>

@@ -24,38 +24,38 @@ export function RecentDiagnosticsCard({ items }: { items: Diagnostic[] }) {
   }
 
   return (
-    <Card className="border-[#252840] bg-[#1a1d2e] shadow-sm">
+    <Card className="border-[#d9e5eb] bg-[#ffffff] shadow-sm">
       <CardHeader className="flex flex-row items-center justify-between">
-        <CardTitle className="text-lg text-white">Recent Diagnostics</CardTitle>
-        <LinkButton href="/records" variant="outline" size="sm" className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+        <CardTitle className="text-lg text-[#062364]">Recent Diagnostics</CardTitle>
+        <LinkButton href="/records" variant="outline" size="sm" className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
           View All Records
         </LinkButton>
       </CardHeader>
       <CardContent className="space-y-3">
         {recent.length === 0 ? (
-          <p className="rounded-xl bg-[#1e2235] px-4 py-8 text-center text-sm text-[#7a8299]">
+          <p className="rounded-xl bg-[#f2f8fa] px-4 py-8 text-center text-sm text-[#58718c]">
             No diagnostics yet. Launch a new diagnostic to get started.
           </p>
         ) : (
           recent.map((item) => (
             <div
               key={item.id}
-              className="flex flex-col gap-3 rounded-xl border border-[#252840] bg-[#12141f] p-4 sm:flex-row sm:items-center sm:justify-between"
+              className="flex flex-col gap-3 rounded-xl border border-[#d9e5eb] bg-[#ffffff] p-4 sm:flex-row sm:items-center sm:justify-between"
             >
               <div>
                 <div className="flex items-center gap-2">
-                  <p className="font-medium text-white">{item.prediction}</p>
+                  <p className="font-medium text-[#062364]">{item.prediction}</p>
                 </div>
-                <p className="mt-1 text-sm text-[#7a8299]">
+                <p className="mt-1 text-sm text-[#58718c]">
                   {format(new Date(item.created_at), "MMM d, yyyy · h:mm a")}
                 </p>
               </div>
               <div className="flex gap-2">
-                <LinkButton href={`/diagnostic/report/${item.id}`} variant="outline" size="sm" className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+                <LinkButton href={`/diagnostic/report/${item.id}`} variant="outline" size="sm" className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
                   <Eye className="mr-1 h-4 w-4" />
                   View Report
                 </LinkButton>
-                <Button variant="outline" size="sm" onClick={() => handleDownload(item.id)} className="border-[#252840] text-[#a0a8b8] hover:bg-[#1e2235] hover:text-white">
+                <Button variant="outline" size="sm" onClick={() => handleDownload(item.id)} className="border-[#d9e5eb] text-[#36516d] hover:bg-[#f2f8fa] hover:text-[#062364]">
                   <Download className="mr-1 h-4 w-4" />
                   Download
                 </Button>
@@ -63,7 +63,7 @@ export function RecentDiagnosticsCard({ items }: { items: Diagnostic[] }) {
             </div>
           ))
         )}
-        <LinkButton href="/diagnostic/new" className="mt-2 w-full bg-[#6dbf8f] text-[#0d1a14] hover:bg-[#5aad7d]">
+        <LinkButton href="/diagnostic/new" className="mt-2 w-full bg-[#0099b3] text-[#ffffff] hover:bg-[#007d96]">
           Launch New Diagnostic
         </LinkButton>
       </CardContent>
