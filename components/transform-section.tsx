@@ -175,13 +175,13 @@ export function TransformSection() {
               className="relative"
             >
               <div className="absolute -inset-8 rounded-full bg-[#0099b3]/8 blur-2xl" />
-              <div className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#d9e5eb] bg-[#ffffff] shadow-2xl shadow-black/40">
+              <div className="relative flex h-24 w-24 items-center justify-center rounded-full border border-[#d9e6eb] bg-[#ffffff] shadow-2xl shadow-black/40">
                 <Image
                   src="/OralSense Logo.png"
                   alt="OralSense AI"
-                  width={64}
-                  height={64}
-                  className="h-16 w-16 object-cover object-left"
+                  width={80}
+                  height={80}
+                  className="h-16 w-auto object-contain"
                 />
               </div>
               <motion.div
